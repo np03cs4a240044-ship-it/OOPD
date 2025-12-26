@@ -6,6 +6,9 @@ public class utils {
 		System.out.println("Hello guys!!");
 		System.out.println("Bye guys!!");
 
+		System.out.println("Utils updated!!");
+
+
 	}
 
 }
